@@ -1,0 +1,14 @@
+{
+  "name": "magpie-sharing-quota",
+  "version": "0.1.0",
+  "description": "Reserve the shared ChatGPT quota in a single Magpie routing group",
+  "type": "module",
+  "magpie": {
+    "hooks": "./quota.hooks.js",
+    "middleware": "./quota.middleware.js",
+    "options": {
+      "group": "daily-working-sharing",
+      "threshold": 50
+    }
+  }
+}
