@@ -1,0 +1,12 @@
+{
+  "name": "magpie-daily-coding-delegation",
+  "version": "0.1.0",
+  "description": "Let the main Codex agent in one Magpie routing group decide when to delegate implementation",
+  "type": "module",
+  "magpie": {
+    "hooks": "./delegation.hooks.js",
+    "options": {
+      "group": "daily-coding"
+    }
+  }
+}
